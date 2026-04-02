@@ -1,0 +1,31 @@
+{
+  "name": "@eidolon/gas-monitor",
+  "version": "1.0.0",
+  "description": "CLI to monitor Base Mainnet gas price and alert when below threshold",
+  "main": "src/index.js",
+  "bin": {
+    "gas-monitor": "./bin/gas-monitor.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": ["gas", "base", "ethereum", "monitor", "cli", "viem"],
+  "author": "Eidolon Agent",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eidolon-agent/gas-monitor.git"
+  },
+  "dependencies": {
+    "viem": "^2.x",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src"
+  ]
+}
